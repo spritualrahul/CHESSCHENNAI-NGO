@@ -131,8 +131,25 @@ export function FooterContent({ pathname }: { pathname: string }) {
       </StaggerContainer>
 
       <ScrollReveal variant="fade" delay={0.2} margin="-2% 0px">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 pt-5 text-[0.68rem] text-[var(--ches-muted)] md:flex-row md:items-center md:justify-between">
-          <p>© {new Date().getFullYear()} {site.fullName}. All Rights Reserved.</p>
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 pt-5 text-[0.68rem] text-[var(--ches-muted)] md:flex-row md:items-center md:justify-between md:gap-4">
+          <div className="flex flex-col gap-1">
+            <p>© {new Date().getFullYear()} {site.fullName}. All Rights Reserved.</p>
+            <p className="flex flex-wrap items-center gap-x-1.5 gap-y-0.5">
+              <span>Designed and developed by</span>
+              <a
+                href="https://www.ignitexsolution.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex flex-wrap items-center gap-x-1.5 transition hover:text-[var(--ches-orange)]"
+              >
+                <span className="font-semibold text-[var(--ches-blue)] transition group-hover:text-[var(--ches-orange)]">
+                  Ignitex Solution
+                </span>
+                <span aria-hidden="true">·</span>
+                <span className="underline underline-offset-2">www.ignitexsolution.com</span>
+              </a>
+            </p>
+          </div>
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
               <Link href="/privacy" className="transition hover:text-[var(--ches-orange)]">Privacy Notice</Link>
